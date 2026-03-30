@@ -1,0 +1,186 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 28 feb 2025, 12:03:25 p. m.
+    Author     : pedro.guifarro
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+/*---------------------------Inicio de sesión--------------------------*/
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins',sans-serif;
+}
+
+body{
+    background-color: #f7783d;
+}
+
+h1{
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 3rem;
+    color: white;
+}
+
+.formulario-inicio{
+    width: 100%;
+    justify-items: center;
+}
+
+.formulario-inicio form{
+    margin-top: 4rem;
+    padding: 2rem;
+    border: 1px solid #afafaf;
+    box-shadow: 3px 2px 3px #333333 ;
+    background-color: white;
+    border-radius: 1rem;
+}
+
+.formulario-inicio label{
+    color: #444343;
+    font-weight: 600;
+
+}
+
+.formulario-inicio .inputs{
+    border:1px solid #8a8686;
+    color: #8a8686;
+    width: 20rem;
+    height: 2.1rem;
+    outline: none;
+    margin: 0.5rem 0;
+    padding-left: 0.3rem;
+}
+
+.formulario-inicio b, .formulario-regis b{
+    color: red;
+}
+
+.inputs::placeholder{
+    font-size: 15px;
+    opacity: 0.8;
+}
+
+
+.acceder{
+    text-decoration: none;
+}
+
+ .btns-ini{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.btns-ini .bt-acceder{
+    display: block;
+    font-size: 20px;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 2px;
+    color: white;
+    background-color: #f7783d;
+}
+
+.btns-ini .bt-acceder:hover{
+    background-color: #f1570f;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/*-----------------------------registrarse-------------------------------------------------*/
+
+.formulario-regis{
+    width: 100%;
+    justify-items: center;
+}
+
+.formulario-regis form{
+    margin-top: 2rem;
+    padding: 2rem;
+    border: 1px solid #afafaf;
+    box-shadow: 3px 2px 3px #333333 ;
+    background-color: white;
+    border-radius: 1rem;
+}
+
+.nombre{
+    display: flex;
+    gap: 1rem;
+}
+
+.nombre label, .correo-regis label,.codigo label,.password label{
+    display: block;
+    color: #444343;
+    font-weight: 600;
+}
+
+.nombre input{
+    padding-left: 0.3rem;
+    width: 10rem;
+    outline: none;
+    margin: 0.5rem 0;
+    height: 2rem;
+    color: #8a8686;
+
+}
+
+.codigo input{
+    padding-left: 0.3rem;
+    width: 5rem;
+    outline: none;
+    margin: 0.5rem 0;
+    height: 2rem;
+    color: #8a8686;
+
+}
+
+.correo-regis input{
+    padding-left: 0.3rem;
+    width: 21.4rem;
+    outline: none;
+    margin: 0.5rem 0;
+    height: 2rem;
+    color: #8a8686;
+
+}
+
+.password input{
+    padding-left: 0.3rem;
+    width: 15rem;
+    outline: none;
+    margin: 0.5rem 0;
+    height: 2rem;
+    color: #8a8686;
+
+}
+
+.btns-regis{
+    display: flex;
+    gap: 9rem;
+    align-items: center;
+}
+
+.formulario-regis button{
+    display: block;
+    font-size: 20px;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 2px;
+    color: white;
+    background-color: #f7783d;
+
+}
+
+.formulario-regis button:hover{
+    background-color: #f1570f;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+

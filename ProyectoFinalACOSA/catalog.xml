@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog" prefer="system">
+    <system systemId="http://localhost:8080/serverAcosa/Server?wsdl" uri="src/conf/xml-resources/web-service-references/Server/wsdl/localhost_8080/serverAcosa/Server.wsdl"/>
+    <system systemId="http://localhost:8080/serverAcosa/Server?xsd=1" uri="src/conf/xml-resources/web-service-references/Server/wsdl/localhost_8080/serverAcosa/Server.xsd_1.xsd"/>
+    <system systemId="http://localhost:8080/servidor/server?wsdl" uri="src/conf/xml-resources/web-service-references/server/wsdl/localhost_8080/servidor/server.wsdl"/>
+    <system systemId="http://localhost:8080/servidor/server?xsd=1" uri="src/conf/xml-resources/web-service-references/server/wsdl/localhost_8080/servidor/server.xsd_1.xsd"/>
+</catalog>

@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='UTF-8'?><!-- Published by JAX-WS RI (http://jax-ws.java.net). RI's version is Metro/2.3.2-b608 (trunk-7979; 2015-01-21T12:50:19+0000) JAXWS-RI/2.2.11-b150120.1832 JAXWS-API/2.2.12 JAXB-RI/2.2.12-b141219.1637 JAXB-API/2.2.13-b141020.1521 svn-revision#unknown. --><xs:schema xmlns:tns="http://paqueteAcosa/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" targetNamespace="http://paqueteAcosa/">
+
+<xs:element name="getFB" type="tns:getFB"/>
+
+<xs:element name="getFBResponse" type="tns:getFBResponse"/>
+
+<xs:element name="getImagenArticulo1" type="tns:getImagenArticulo1"/>
+
+<xs:element name="getImagenArticulo1Response" type="tns:getImagenArticulo1Response"/>
+
+<xs:element name="getImagenArticulo2" type="tns:getImagenArticulo2"/>
+
+<xs:element name="getImagenArticulo2Response" type="tns:getImagenArticulo2Response"/>
+
+<xs:element name="getImagenArticulo3" type="tns:getImagenArticulo3"/>
+
+<xs:element name="getImagenArticulo3Response" type="tns:getImagenArticulo3Response"/>
+
+<xs:element name="getImagenArticulo4" type="tns:getImagenArticulo4"/>
+
+<xs:element name="getImagenArticulo4Response" type="tns:getImagenArticulo4Response"/>
+
+<xs:element name="getInforArticulo1" type="tns:getInforArticulo1"/>
+
+<xs:element name="getInforArticulo1Response" type="tns:getInforArticulo1Response"/>
+
+<xs:element name="getInforArticulo2" type="tns:getInforArticulo2"/>
+
+<xs:element name="getInforArticulo2Response" type="tns:getInforArticulo2Response"/>
+
+<xs:element name="getInforArticulo3" type="tns:getInforArticulo3"/>
+
+<xs:element name="getInforArticulo3Response" type="tns:getInforArticulo3Response"/>
+
+<xs:element name="getInforArticulo4" type="tns:getInforArticulo4"/>
+
+<xs:element name="getInforArticulo4Response" type="tns:getInforArticulo4Response"/>
+
+<xs:element name="getInstagram" type="tns:getInstagram"/>
+
+<xs:element name="getInstagramResponse" type="tns:getInstagramResponse"/>
+
+<xs:element name="getTelegram" type="tns:getTelegram"/>
+
+<xs:element name="getTelegramResponse" type="tns:getTelegramResponse"/>
+
+<xs:element name="getWhatsApp" type="tns:getWhatsApp"/>
+
+<xs:element name="getWhatsAppResponse" type="tns:getWhatsAppResponse"/>
+
+<xs:complexType name="getInforArticulo4">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getInforArticulo4Response">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getInstagram">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getInstagramResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getImagenArticulo1">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getImagenArticulo1Response">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getInforArticulo3">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getInforArticulo3Response">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getInforArticulo2">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getInforArticulo2Response">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getImagenArticulo3">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getImagenArticulo3Response">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getInforArticulo1">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getInforArticulo1Response">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getFB">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getFBResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getImagenArticulo2">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getImagenArticulo2Response">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getImagenArticulo4">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getImagenArticulo4Response">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getWhatsApp">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getWhatsAppResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="getTelegram">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getTelegramResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+</xs:schema>
